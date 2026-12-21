@@ -60,6 +60,8 @@
             ToolStripMenuItem_DailyAccountClosing = new ToolStripMenuItem();
             ToolStripMenuItem_Reports = new ToolStripMenuItem();
             purchaseReportToolStripMenuItem = new ToolStripMenuItem();
+            ToolStripMenuItem_User = new ToolStripMenuItem();
+            ToolStripMenuItem_Attendance = new ToolStripMenuItem();
             ToolStripMenuItem_Settings = new ToolStripMenuItem();
             ToolStripMenuItem_Backup = new ToolStripMenuItem();
             LblFormHeader = new Label();
@@ -73,6 +75,7 @@
             LblDate = new Label();
             LblTime = new Label();
             PicBoxCompanyLogo = new PictureBox();
+            ToolStripMenuItem_VendorProductLink = new ToolStripMenuItem();
             TlpMdiVegitableBox.SuspendLayout();
             TlpMain.SuspendLayout();
             TlpHeader.SuspendLayout();
@@ -148,7 +151,7 @@
             // menuStrip
             // 
             menuStrip.Dock = DockStyle.Fill;
-            menuStrip.Items.AddRange(new ToolStripItem[] { ToolStripMenuItem_Master, ToolStripMenuItem_Billing, ToolStripMenuItem_Purchase, ToolStripMenuItem_Stock, ToolStripMenuItem_Accounts, ToolStripMenuItem_Reports, ToolStripMenuItem_Settings });
+            menuStrip.Items.AddRange(new ToolStripItem[] { ToolStripMenuItem_Master, ToolStripMenuItem_Billing, ToolStripMenuItem_Purchase, ToolStripMenuItem_Stock, ToolStripMenuItem_Accounts, ToolStripMenuItem_Reports, ToolStripMenuItem_User, ToolStripMenuItem_Settings });
             menuStrip.Location = new Point(0, 0);
             menuStrip.Name = "menuStrip";
             menuStrip.Size = new Size(909, 44);
@@ -282,7 +285,7 @@
             // 
             // ToolStripMenuItem_Stock
             // 
-            ToolStripMenuItem_Stock.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_PriceUpdate, ToolStripMenuItem_StockMrpCleanup, ToolStripMenuItem_StockAdjustment });
+            ToolStripMenuItem_Stock.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_PriceUpdate, ToolStripMenuItem_StockMrpCleanup, ToolStripMenuItem_StockAdjustment, ToolStripMenuItem_VendorProductLink });
             ToolStripMenuItem_Stock.Font = new Font("Calibri", 14.25F, FontStyle.Bold, GraphicsUnit.Point);
             ToolStripMenuItem_Stock.ForeColor = Color.FromArgb(163, 0, 34);
             ToolStripMenuItem_Stock.Name = "ToolStripMenuItem_Stock";
@@ -294,7 +297,7 @@
             ToolStripMenuItem_PriceUpdate.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point);
             ToolStripMenuItem_PriceUpdate.ForeColor = Color.DarkGreen;
             ToolStripMenuItem_PriceUpdate.Name = "ToolStripMenuItem_PriceUpdate";
-            ToolStripMenuItem_PriceUpdate.Size = new Size(212, 24);
+            ToolStripMenuItem_PriceUpdate.Size = new Size(225, 24);
             ToolStripMenuItem_PriceUpdate.Text = "&Price Update";
             ToolStripMenuItem_PriceUpdate.Click += ToolStripMenuItem_PriceUpdate_Click;
             // 
@@ -303,7 +306,7 @@
             ToolStripMenuItem_StockMrpCleanup.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point);
             ToolStripMenuItem_StockMrpCleanup.ForeColor = Color.DarkGreen;
             ToolStripMenuItem_StockMrpCleanup.Name = "ToolStripMenuItem_StockMrpCleanup";
-            ToolStripMenuItem_StockMrpCleanup.Size = new Size(212, 24);
+            ToolStripMenuItem_StockMrpCleanup.Size = new Size(225, 24);
             ToolStripMenuItem_StockMrpCleanup.Text = "Stock MRP &Cleanup";
             ToolStripMenuItem_StockMrpCleanup.Click += ToolStripMenuItem_StockMrpCleanup_Click;
             // 
@@ -312,7 +315,7 @@
             ToolStripMenuItem_StockAdjustment.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point);
             ToolStripMenuItem_StockAdjustment.ForeColor = Color.DarkGreen;
             ToolStripMenuItem_StockAdjustment.Name = "ToolStripMenuItem_StockAdjustment";
-            ToolStripMenuItem_StockAdjustment.Size = new Size(212, 24);
+            ToolStripMenuItem_StockAdjustment.Size = new Size(225, 24);
             ToolStripMenuItem_StockAdjustment.Text = "Stock Adjustmen&t";
             ToolStripMenuItem_StockAdjustment.Click += ToolStripMenuItem_StockAdjustment_Click;
             // 
@@ -387,6 +390,24 @@
             purchaseReportToolStripMenuItem.Size = new Size(148, 24);
             purchaseReportToolStripMenuItem.Text = "&All Report";
             purchaseReportToolStripMenuItem.Click += purchaseReportToolStripMenuItem_Click;
+            // 
+            // ToolStripMenuItem_User
+            // 
+            ToolStripMenuItem_User.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_Attendance });
+            ToolStripMenuItem_User.Font = new Font("Calibri", 14.25F, FontStyle.Bold, GraphicsUnit.Point);
+            ToolStripMenuItem_User.ForeColor = Color.FromArgb(163, 0, 34);
+            ToolStripMenuItem_User.Name = "ToolStripMenuItem_User";
+            ToolStripMenuItem_User.Size = new Size(59, 40);
+            ToolStripMenuItem_User.Text = "&User";
+            // 
+            // ToolStripMenuItem_Attendance
+            // 
+            ToolStripMenuItem_Attendance.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            ToolStripMenuItem_Attendance.ForeColor = Color.DarkGreen;
+            ToolStripMenuItem_Attendance.Name = "ToolStripMenuItem_Attendance";
+            ToolStripMenuItem_Attendance.Size = new Size(158, 24);
+            ToolStripMenuItem_Attendance.Text = "&Attendance";
+            ToolStripMenuItem_Attendance.Click += ToolStripMenuItem_Attendance_Click;
             // 
             // ToolStripMenuItem_Settings
             // 
@@ -562,6 +583,15 @@
             PicBoxCompanyLogo.TabIndex = 2;
             PicBoxCompanyLogo.TabStop = false;
             // 
+            // ToolStripMenuItem_VendorProductLink
+            // 
+            ToolStripMenuItem_VendorProductLink.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            ToolStripMenuItem_VendorProductLink.ForeColor = Color.DarkGreen;
+            ToolStripMenuItem_VendorProductLink.Name = "ToolStripMenuItem_VendorProductLink";
+            ToolStripMenuItem_VendorProductLink.Size = new Size(225, 24);
+            ToolStripMenuItem_VendorProductLink.Text = "Vendor &Product Links";
+            ToolStripMenuItem_VendorProductLink.Click += ToolStripMenuItem_VendorProductLink_Click;
+            // 
             // MdiVegetableBox
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -641,5 +671,8 @@
         private ToolStripMenuItem ToolStripMenuItem_PriceUpdate;
         private ToolStripMenuItem ToolStripMenuItem_StockMrpCleanup;
         private ToolStripMenuItem ToolStripMenuItem_StockAdjustment;
+        private ToolStripMenuItem ToolStripMenuItem_User;
+        private ToolStripMenuItem ToolStripMenuItem_Attendance;
+        private ToolStripMenuItem ToolStripMenuItem_VendorProductLink;
     }
 }
