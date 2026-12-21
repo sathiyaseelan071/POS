@@ -449,5 +449,18 @@ namespace VegetableBox
                 MessageBox.Show(ex.Message, "Vegetable Box");
             }
         }
+
+        private void ToolStripMenuItem_VendorProductLink_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                FrmVendorProductLink frmVendorProductLink = new FrmVendorProductLink();
+                this.ShowForm(frmVendorProductLink);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Vegetable Box");
+            }
+        }
     }
 }

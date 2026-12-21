@@ -1,13 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
+    <Compile Update="Accounts\FrmVendorPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ByUseNewFileCreation\FrmVendorProductLink.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="FrmAttendance.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="FrmBackup.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmStockAdjustment.cs">
+    <Compile Update="Stock\FrmStockAdjustment.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="FrmPriceUpdate.cs">
@@ -28,25 +34,22 @@
     <Compile Update="Accounts\FrmUndiyalCreditDebit.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Accounts\FrmVendorPayment.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Accounts\FrmExpenseRecorder.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Accounts\FrmVendorInvoiceEntry.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmPos.cs">
+    <Compile Update="Pos\FrmPos.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmPosCreditCustomer.cs">
+    <Compile Update="Pos\FrmPosCreditCustomer.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="FrmProduct.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmPurchaseEntry.cs">
+    <Compile Update="Stock\FrmPurchaseEntry.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="FrmReport.cs">
@@ -58,10 +61,10 @@
     <Compile Update="FrmRateMaster.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmStockMRPCleanup.cs">
+    <Compile Update="Stock\FrmStockMRPCleanup.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FrmTagPrint.cs">
+    <Compile Update="Stock\FrmTagPrint.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Master\FrmCustomerMaster.cs">
